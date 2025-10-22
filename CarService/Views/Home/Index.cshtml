@@ -1,0 +1,39 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервиз за BMW</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <div class="centered-container">
+        <header>
+            <h1>Сервиз за BMW</h1>
+            <nav>
+                <a href="@Url.Action("Index", "Home")">Начало</a>
+                <a href="@Url.Action("Gallery", "Home")">Галерия</a>
+                <a href="@Url.Action("Downloads", "Home")">Файлове</a>
+                <a href="@Url.Action("Feedback", "Feedback")">Мнения</a>
+                <a href="@Url.Action("ByName", "Feedback")">По име</a>
+
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>За нас</h2>
+                <img src="~/Images/bmw-repair.jpg" alt="Сервиз за BMW" class="responsive-img">
+                <p>Ние сме специализиран сервиз за BMW, предлагащ качествени ремонти на двигатели, трансмисии и други. Нашата мисия е да върнем вашия автомобил на пътя в перфектно състояние.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Сервиз за BMW. Всички права запазени.</p>
+        </footer>
+    </div>
+</body>
+</html>

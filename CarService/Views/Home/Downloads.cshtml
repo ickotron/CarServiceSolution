@@ -1,0 +1,37 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Файлове за изтегляне</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <header>
+        <h1>Сервиз за BMW</h1>
+        <nav>
+            <a href="@Url.Action("Index", "Home")">Начало</a>
+            <a href="@Url.Action("Gallery", "Home")">Галерия</a>
+            <a href="@Url.Action("Downloads", "Home")">Файлове</a>
+            <a href="@Url.Action("Feedback", "Feedback")">Мнения</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="downloads">
+            <h2>Файлове за изтегляне</h2>
+            <ul>
+                <li><a href="~/Images/prices1.pdf" download>Примерна ценова листа 1</a></li>
+                <li><a href="~/Images/prices2.pdf" download>Примерна ценова листа 2</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Сервиз за BMW. Всички права запазени.</p>
+    </footer>
+</body>
+</html>

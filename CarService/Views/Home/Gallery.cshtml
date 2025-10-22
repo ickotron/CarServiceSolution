@@ -1,0 +1,42 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерия | Сервиз за BMW</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Галерия на BMW сервиз</h1>
+        <nav>
+            <a href="@Url.Action("Index", "Home")">Начало</a>
+            <a href="@Url.Action("Gallery", "Home")">Галерия</a>
+            <a href="@Url.Action("Downloads", "Home")">Файлове</a>
+            <a href="@Url.Action("Feedback", "Feedback")">Мнения</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="gallery">
+            <h2>Галерия</h2>
+            <div class="gallery">
+                <img src="~/Images/engine1.jpg" alt="Ремонт на двигател" />
+                <img src="~/Images/engine2.jpg" alt="Разглобен двигател" />
+                <img src="~/Images/car1.jpg" alt="BMW готово за път" />
+                <img src="~/Images/car2.jpg" alt="Ремонт на трансмисия" />
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Сервиз за BMW. Всички права запазени.</p>
+    </footer>
+
+    <script src="~/Scripts/script.js"></script>
+</body>
+</html>

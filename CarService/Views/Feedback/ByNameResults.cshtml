@@ -1,0 +1,36 @@
+﻿@model List<CarService.Models.Comment>
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8" />
+    <title>Резултати</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <div class="centered-container">
+        <h2>Коментари за: <strong>@ViewBag.Name</strong></h2>
+
+        @if (Model != null && Model.Any())
+        {
+            <ul>
+                @foreach (var c in Model)
+                {
+                    <li>
+                        <strong>@c.Name</strong>: <em>@c.Message</em><br />
+                        <small>@c.DatePosted.ToString("dd.MM.yyyy HH:mm")</small>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>Няма намерени коментари за това име.</p>
+        }
+
+        <a href="@Url.Action("ByName", "Feedback")">⬅ Върни се назад</a>
+    </div>
+</body>
+</html>

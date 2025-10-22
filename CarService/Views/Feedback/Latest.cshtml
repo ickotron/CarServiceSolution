@@ -1,0 +1,55 @@
+﻿@model List<CarService.Models.Comment>
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Последни коментари</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <div class="centered-container">
+        <header>
+            <h1>Последни мнения</h1>
+            <nav>
+                <a href="@Url.Action("Index", "Home")">Начало</a>
+                <a href="@Url.Action("Gallery", "Home")">Галерия</a>
+                <a href="@Url.Action("Downloads", "Home")">Файлове</a>
+                <a href="@Url.Action("Feedback", "Feedback")">Мнения</a>
+                <a href="@Url.Action("ByName", "Feedback")">По име</a>
+
+            </nav>
+        </header>
+
+        <main>
+            <section id="latest-comments">
+                <h2>10–20 последни коментара</h2>
+
+                @if (Model != null && Model.Any())
+                {
+                    <ul>
+                        @foreach (var c in Model)
+                        {
+                            <li>
+                                <strong>@c.Name</strong> каза:<br />
+                                <em>@c.Message</em><br />
+                                <small>@c.DatePosted.ToString("dd.MM.yyyy HH:mm")</small>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p>Все още няма коментари.</p>
+                }
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Сервиз за BMW. Всички права запазени.</p>
+        </footer>
+    </div>
+</body>
+</html>

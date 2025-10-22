@@ -1,0 +1,21 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8" />
+    <title>Търсене по име</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <div class="centered-container">
+        <h1>Потърси коментари по име</h1>
+        <form method="post" action="@Url.Action("ByName", "Feedback")">
+            <label for="name">Въведи име:</label>
+            <input type="text" name="name" id="name" required />
+            <button type="submit">Търси</button>
+        </form>
+    </div>
+</body>
+</html>

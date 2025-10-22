@@ -1,0 +1,45 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Мнения</title>
+    <link rel="stylesheet" href="~/Content/style.css" />
+</head>
+<body>
+    <div class="centered-container">
+        <header>
+            <h1>Мнения</h1>
+            <nav>
+                <a href="@Url.Action("Index", "Home")">Начало</a>
+                <a href="@Url.Action("Gallery", "Home")">Галерия</a>
+                <a href="@Url.Action("Downloads", "Home")">Файлове</a>
+                <a href="@Url.Action("Feedback", "Feedback")">Мнения</a>
+                <a href="@Url.Action("ByName", "Feedback")">По име</a>
+
+            </nav>
+        </header>
+
+        <main>
+            <section id="feedback">
+                <h2>Оставете мнение</h2>
+                <form method="post" action="@Url.Action("Submit", "Feedback")">
+                    <label for="Name">Вашето име:</label>
+                    <input type="text" id="Name" name="Name" required>
+
+                    <label for="Message">Коментар:</label>
+                    <textarea id="Message" name="Message" required></textarea>
+
+                    <button type="submit">Изпрати</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Сервиз за BMW. Всички права запазени.</p>
+        </footer>
+    </div>
+</body>
+</html>
